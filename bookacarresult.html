@@ -1,0 +1,123 @@
+<html>
+    <head>
+        <title>
+            Booking Result
+        </title>
+         <link rel="icon" href="image/logo.png" type="image/png">
+         <meta name="viewport" content="width=device-width">
+
+         <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-image: url("image/backgroundbookcar.png" );
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .headertext{color: blue;text-align: center;}
+        .mainnav{background: black;}
+        .mainnav {text-align: center;}
+        .mainnav a{text-decoration: none;color: white;}
+        .mainnav p{display: inline-block;}
+        .mainnav p{margin-left: 70px;}
+        strong{color: black;}
+        p{color: black;}
+        footer{background: black; color: white;}
+        footer {text-align: center;}
+        footer p{display: inline-block;}
+        footer p{margin-left: 70px;color: white;}
+        
+        
+         @media only screen and (min-width: 801px) {
+            .mainnav{display: block;}
+            .headertext{display: none;}
+            #nav-toggle{display: none;}
+            
+        }
+
+        @media only screen and (max-width: 800px) {
+            .mainnav{display: none;}
+            #nav-toggle{display: block;}
+            .headertext{display: block;}
+            .logo{display: none;}
+            
+        }
+        
+         </style>
+    </head>
+    <body> 
+
+        <header>    
+            <img class="logo" src="image/logo1.jpg" alt="Logo" width="1910" height="250">
+            <h1 class="headertext">Get A Ride Car Rental Company</h1>
+        </header>
+        <button id="nav-toggle"><img src="image\main menu button.png" alt="Menu" width="100" height="50" style="border: none;"></button>
+<script>
+document.getElementById('nav-toggle').addEventListener('click', function() {
+    var nav = document.querySelector('.mainnav');
+    if (nav.style.display === 'none' || nav.style.display === '') {
+        nav.style.display = 'block';
+    } else {
+        nav.style.display = 'none';
+    }
+});
+</script>
+
+        <nav class="mainnav">
+            <p><a href="home.html">Home</a></p>
+            <p><a href="bookacar.html">Book a car</a></p>
+            <p><a href="contactus.html">Contact us</a></p>
+            <p><a href="aboutus.html">About us</a></p>
+        </nav>
+
+        <article>
+
+            <div id="result"></div>
+            <script>
+            
+            (function () {
+                var f = location.search || "";
+                f = f.replace(/\+/g, " ");
+                var params = {};
+                if (f.length > 1) {
+                var pairs = f.substring(1).split("&");
+                for (var i = 0; i < pairs.length; i++) {
+                    var parts = pairs[i].split("=");
+                    var key = parts[0] ? decodeURIComponent(parts[0]) : "";
+                    var val = parts[1] ? decodeURIComponent(parts[1]) : "";
+                    if (key) {
+                    params[key] = val;
+                    }
+                }
+                }
+                var name = params.name || "";
+                var email = params.email || "";
+                var phone = params.phone || "";
+                var car = params.car || "";
+                var pickup = params.Pickup || "";
+                var returnDate = params.Return || "";
+                var comments = params.comments || "";
+
+                document.getElementById("result").innerHTML =
+                "<h2>Booking Details</h2>" +
+                "<p><strong>Name:</strong> " + name + "</p>" +
+                "<p><strong>Email:</strong> " + email + "</p>" +
+                "<p><strong>Phone:</strong> " + phone + "</p>" +
+                "<p><strong>Car Selection:</strong> " + car + "</p>" +
+                "<p><strong>Pickup Date:</strong> " + pickup + "</p>" +
+                "<p><strong>Return Date:</strong> " + returnDate + "</p>" +
+                "<p><strong>Comments:</strong> " + comments.replace(/\n/g, '<br>') + "</p>";
+            })();
+            </script>
+
+        <aside>
+            
+        </aside>
+
+        <footer>
+            <p>Saudi Arabia, Al-Qassim Region, Buraydah</p>
+        </footer>
+
+    </body>
+</html>

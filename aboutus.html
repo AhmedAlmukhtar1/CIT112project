@@ -1,0 +1,116 @@
+<html>
+    <head>
+        <title> 
+            About us
+        </title>
+         <link rel="icon" href="C:\Users\aaalm\Desktop\A\CIT112\Project\image\logo.png" type="image/png">
+         <meta name="viewport" content="width=device-width">
+
+         <style>
+       body {
+            background-image: url("image/backgroundbookcar.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .mainnav{background: black;}
+        .mainnav {text-align: center;}
+        .mainnav a{text-decoration: none;color: white;}
+        .mainnav p{display: inline-block;}
+        .mainnav p{margin-left: 70px;}
+        .y{color: #4B006E;}
+        p{color: #1F2A30;}
+        li{color: #1F2A30;}
+        .footer{color: white;}
+        .aside{color: #F5C542;}
+
+
+
+
+        footer{background: black; color: white;}
+        footer {text-align: center;}
+        footer p{display: inline-block;}
+        footer p{margin-left: 70px;}
+        footer p{color: white;}
+        .headertext{color: #4B006E;text-align: center;}
+
+        article {float: left; width: 85%;}
+        aside {float: right; width: 10%;}
+        aside h2 {text-align: center; color: red;}
+        aside p {text-align: center;color: red;}
+        article, aside {padding: 20px; }
+        article{ border: 1px solid black;}
+        footer {clear: both;}
+
+        @media only screen and (min-width: 801px) {
+            .mainnav{display: block;}
+            .headertext{display: none;}
+            #nav-toggle{display: none;}
+            
+        }
+
+        @media only screen and (max-width: 800px) {
+            .mainnav{display: none;}
+            #nav-toggle{display: block;}
+            .headertext{display: block;}
+            .logo{display: none;}
+            aside{display: none;}
+            
+        }
+
+         </style>
+    </head>
+    <body> 
+
+        <header>    
+            <img class="logo" src="image\logo1.jpg" alt="Logo" width="1895 px" height="250 px">
+            <h1 class="headertext">Get A Ride Car Rental Company</h1>
+        </header>
+        <button id="nav-toggle"><img src="image\main menu button.png" alt="Menu" width="100" height="50" style="border: none;"></button>
+<script>
+document.getElementById('nav-toggle').addEventListener('click', function() {
+    var nav = document.querySelector('.mainnav');
+    if (nav.style.display === 'none' || nav.style.display === '') {
+        nav.style.display = 'block';
+    } else {
+        nav.style.display = 'none';
+    }
+});
+</script>
+
+        <nav class="mainnav">
+            <p><a href="home.html">Home</a></p>
+            <p><a href="bookacar.html">Book a car</a></p>
+            <p><a href="contactus.html">Contact us</a></p>
+            <p><a href="aboutus.html">About us</a></p>
+
+        </nav>
+
+        <article>
+            <h1 class="y">About Us</h1>
+            <p>Welcome to Get a Ride, your trusted partner for reliable, affordable, and hassle-free car rental services. Since our founding, we’ve been committed to making every journey smooth, comfortable, and memorable—whether you’re traveling for business, exploring new destinations, or simply need a dependable vehicle for daily use.</p>
+            <h1 class="y">Who We Are</h1>
+            <p>At Get a Ride, we believe renting a car should be simple, transparent, and stress-free. Our team is made up of passionate professionals dedicated to delivering excellent customer service, maintaining a high-quality fleet, and ensuring that every customer drives away with confidence.</p>
+            <h1 class="y">What We Offer</h1>
+            <ul>
+                <li>A wide selection of vehicles—from compact cars and sedans to SUVs, vans, and luxury models</li>
+                <li>Competitive prices with no hidden fees</li>
+                <li>Flexible rental options designed for short-term, long-term, and corporate needs</li>
+                <li>Well-maintained, fully inspected, and clean vehicles</li>
+                <li>Easy online booking and fast pick-up/drop-off experience</li>
+            </ul>
+        </article>
+
+        <aside>
+            <h2 class="aside">Breaking News</h2>
+            <p class="aside">Dr.Tariq has won a free car!</p>
+            <p class="aside">Their is a new car Collection   </p>
+            <p class="aside">SPECIAL OFFERS DO NOT MISS IT OUT</p>
+        </aside>
+
+        <footer class="footer">
+            <p>Saudi Arabia, Eastern region, Qatif</p>
+        </footer>
+
+    </body>
+</html>

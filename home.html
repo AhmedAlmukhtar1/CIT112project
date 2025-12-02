@@ -1,0 +1,168 @@
+<html>
+    <head>
+        <title> 
+            Home 
+        </title>
+         <link rel="icon" href="image/logo.png" type="image/png">
+         <meta name="viewport" content="width=device-width">
+
+         <style>
+        body {
+            background-image: url("image/backgroundbookcar.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .mainnav{background: black; display: none;}
+        .mainnav {text-align: center;}
+        .mainnav a{text-decoration: none;color: white;}
+        .mainnav p{display: inline-block;}
+        .mainnav p{margin-left: 70px;}
+
+            figure{
+                display: inline-block;
+                margin: 20px;
+                text-align: center;
+            }
+            article {
+                text-align: center;
+            }
+        
+        footer{background: black; color: white;}
+        footer {text-align: center;}
+        footer p{display: inline-block;}
+        footer p{margin-left: 70px;}
+        button {
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+        }
+        .a{text-align: center;}
+        .b{text-align: left;}
+        .headertext{color: #4B006E;text-align: center;}
+        .c{font-size: 2em;color: #4B006E;}
+        .b{color: #1F2A30;}
+        .a{color: #4B006E;}
+        .car1{color: red;font-size:1.4em}
+        .car2{color: blue;font-size:1.4em}
+        .car3{color: white;font-size:1.4em}
+        .car4{color: silver;font-size:1.4em}
+        .s{font-size: 2em;color: #4B006E;}
+        .n{text-align: left;color: #1F2A30;}
+        .u{text-align: left;color: #4B006E;}
+
+        @media only screen and (min-width: 801px) {
+            .mainnav{display: block;}
+            .headertext{display: none;}
+            #nav-toggle{display: none;}
+            .b{display: none;}
+            .n{display: block;}
+            .u{display: none;}
+        }
+
+        @media only screen and (max-width: 800px) {
+            .mainnav{display: none;}
+            #nav-toggle{display: block;}
+            .cars{display: none;}
+            .headertext{display: block;}
+            .logo{display: none;}
+            .i{display: none;}
+            .s{display: none;}
+        }
+            
+        
+
+
+
+         </style>
+    </head>
+    <body> 
+
+        <header>    
+            <img class="logo" src="image/logo1.jpg" alt="Logo" width="1880 px" height="250 px">
+            <h1 class="headertext">Get A Ride Car Rental Company</h1>
+        </header>
+
+<button id="nav-toggle"><img src="image\main menu button.png" alt="Menu" width="100" height="50" style="border: none;"></button>
+<script>
+document.getElementById('nav-toggle').addEventListener('click', function() {
+    var nav = document.querySelector('.mainnav');
+    if (nav.style.display === 'none' || nav.style.display === '') {
+        nav.style.display = 'block';
+    } else {
+        nav.style.display = 'none';
+    }
+});
+</script>
+
+        <nav class="mainnav">
+            <p><a href="home.html">Home</a></p>
+            <p><a href="bookacar.html">Book a car</a></p>
+            <p><a href="contactus.html">Contact us</a></p>
+            <p><a href="aboutus.html">About us</a></p>
+
+        </nav>
+
+        <article>
+            <h2 class="a">
+                Who We Are
+            </h2>
+            <p class="n">
+                At Get a Ride, we believe renting a car should be simple, transparent, and stress-free. Our team is made up of passionate professionals dedicated to delivering excellent customer service, maintaining a high-quality fleet, and ensuring that every customer drives away with confidence.
+
+            </p>
+            
+            <div class="e">
+                <figure class="i">
+                <figcaption class="c">Highly recommended by our customers</figcaption>
+                <img src="image\a.png" alt="rev" width="1300 px" >
+            </figure>
+            <h2 class="u">Some of our customers reviews</h2>
+            <p class="b">All was very simply and smooth<br>By: Kristoof Kuczynski, 27 Nov 2025</p>
+            <p class="b">wasy to book a car<br>By: Eddy Van Linden, 28Nov 2025</p>
+            <p class="b">prices were very good<Br>By: Eddie d, 28 Nov 2025</p>
+            <p class="b">thank you very much<br>By:Jehad Rammah, 28 Nov 2025</p>
+            </div>
+
+            <h2 class="s">Some off our car Collection</h2>
+            <figure class="cars">
+                <figcaption class="car1">Mercedes-AMG</figcaption>
+                <img src="image/car1.jpg" alt="Car 1" width="300 px" height="300 px">
+                
+            </figure>
+
+            <figure class="cars">
+                <figcaption class="car2">Oodie </figcaption>
+                <img src="image/car2.jpg" alt="Car 2" width="300 px" height="300 px">
+                
+            </figure>
+
+            <figure class="cars">
+                <figcaption class="car3">Range Rover </figcaption>
+                <img src="image/car3.jpg" alt="Car 3" width="300 px" height="300 px">
+                
+            </figure>
+
+            <figure class="cars">
+                <figcaption class="car4">McLaren</figcaption>
+                <img src="image/car4.jpg" alt="Car 4" width="300 px" height="300 px">
+                
+            </figure>
+            <br>
+            <button onclick="location.href='bookacar.html'">
+                <img src="image/Book Now.png" alt="Book Now" width="200 px" height="70 px">
+                
+        </button>
+        </article>
+
+        
+
+        <footer>
+            <p>Saudi Arabia, Eastern region, Qatif</p>
+        </footer>
+
+
+
+
+    </body>
+</html> 
